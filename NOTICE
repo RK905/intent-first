@@ -1,0 +1,19 @@
+intent-first
+
+This project contains a modified version of skills/brainstorming/
+(SKILL.md and builder-check-prompt.md) from https://github.com/obra/superpowers,
+Copyright (c) 2025 Jesse Vincent, licensed under the MIT License (see LICENSE).
+
+Modified by Rayen Kamta / GeeksDoByte (Rayen@geeksdobyte.com), 2026.
+
+Changes: renamed; rewrote as a shorter (about half the length), self-contained
+SKILL.md organized as numbered steps (triage, look, first message, conversation,
+approaches, design and approval); merged builder-check-prompt.md into SKILL.md as
+one compact prompt; removed the visual companion (visual-companion.md and the
+scripts/ browser server) in favor of inline text sketches and an optional
+throwaway HTML mockup; condensed the conversation guidance, playback, and
+"how it gets made" sections into bullets; kept the hard gate, the spike
+exception, the "just dive in" opt-out, the size table, and the builder-check
+triage; turned the Red Flags table into a short Traps list; replaced the
+docs/superpowers/specs path with docs/specs; removed references to other
+superpowers skills.
